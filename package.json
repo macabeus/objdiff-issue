@@ -1,0 +1,8 @@
+{
+  "name": "objdiff-wasm-state-bug",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "objdiff-wasm": "^3.6.1"
+  }
+}
